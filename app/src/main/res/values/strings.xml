@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Countdown</string>
+    <string name="widget_not_configured_title">No countdown selected</string>
+    <string name="widget_not_configured_desc">Tap to select</string>
+    <string name="widget_configure_title">Choose a Countdown</string>
+    <string name="widget_configure_empty">No countdowns available. Create a countdown in the app first.</string>
+    <string name="event_name_label">Event Name</string>
+    <string name="event_name_placeholder">e.g., Vacation to Hawaii</string>
+    <string name="select_date_label">Date</string>
+    <string name="select_time_label">Time</string>
+    <string name="save_button">Save</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="edit_button">Edit</string>
+    <string name="delete_button">Delete</string>
+    <string name="delete_confirm_title">Delete Countdown</string>
+    <string name="delete_confirm_message">Are you sure you want to delete this countdown?</string>
+    <string name="error_empty_name">Name cannot be empty</string>
+    <string name="error_past_date">Please select a future date and time</string>
+    <string name="empty_events">No active countdowns.\nTap + to create your first event.</string>
+    <string name="arrived">Event has arrived</string>
+    
+    <!-- New design elements -->
+    <string name="notes_label">Notes (Optional)</string>
+    <string name="notes_placeholder">e.g., hotel reservation, exam room number...</string>
+    <string name="category_label">Category</string>
+    <string name="pin_label">Pin this countdown</string>
+    <string name="pinned_section_title">Pinned</string>
+    <string name="all_active_section_title">All Countdowns</string>
+    <string name="completed_section_title">Completed</string>
+    <string name="sort_label">Sort by</string>
+    <string name="sort_soonest">Soonest first</string>
+    <string name="sort_latest">Latest first</string>
+    <string name="sort_alphabetical">Alphabetical</string>
+    <string name="no_notes">No notes added.</string>
+</resources>
