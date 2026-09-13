@@ -107,11 +107,13 @@ class MainActivity : ComponentActivity() {
                             val eventIdStr = backStackEntry.arguments?.getString("eventId")
                             val eventId = eventIdStr?.toIntOrNull() ?: -1
                             
-                            val editEvent by if (eventId != -1) {
-                                viewModel.getEventById(eventId).collectAsState(initial = null)
-                            } else {
-                                remember { androidx.compose.runtime.mutableStateOf(null) }
-                            }
+                            val editEvent by remember(eventId) {
+                                if (eventId != -1) {
+                                    viewModel.getEventById(eventId)
+                                } else {
+                                    kotlinx.coroutines.flow.flowOf(null)
+                                }
+                            }.collectAsState(initial = null)
 
                             CreateEventScreen(
                                 initialEvent = editEvent,

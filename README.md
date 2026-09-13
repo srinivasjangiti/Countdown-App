@@ -100,7 +100,7 @@ The app provides an adaptive `AppWidgetProvider` that dynamically resolves layou
 ```
 Countdown App/
 ├── app/
-│   ├── build.gradle.kts                 # Android Gradle configuration & dependencies
+│   ├── build.gradle.kts                 # Android module build configuration & dependencies
 │   └── src/
 │       ├── main/
 │       │   ├── AndroidManifest.xml      # App permissions, Activities & Widget Receivers
@@ -127,16 +127,26 @@ Countdown App/
 │       │   │   │   └── viewmodel/
 │       │   │   │       └── CountdownViewModel.kt # StateFlow management & CRUD actions
 │       │   └── res/
+│       │       ├── drawable/            # Launcher and widget vector drawables
 │       │       ├── layout/              # XML layouts for Small, Medium, and Large widgets
-│       │       ├── values/              # Strings, colors, and design tokens
-│       │       └── xml/                 # AppWidgetProviderInfo XML metadata
+│       │       ├── mipmap-anydpi-v26/   # Adaptive launcher icon definitions
+│       │       ├── values/              # Strings, colors, design tokens & themes.xml
+│       │       ├── values-night/        # Dark mode theme overrides
+│       │       └── xml/                 # Widget info, backup rules & data extraction rules
 │       └── test/                        # Robolectric & Roborazzi screenshot tests
+├── gradle/
+│   ├── libs.versions.toml               # Centralized Gradle Version Catalog (dependencies & plugins)
+│   └── wrapper/                         # Gradle 8.9 distribution wrapper configuration
 ├── .build-outputs/
 │   └── app-debug.apk                    # Pre-built debug APK ready for device installation
 ├── .gitignore                           # Android Studio, Gradle, and OS ignore specifications
+├── build.gradle.kts                     # Top-level root Gradle build file
+├── gradle.properties                    # JVM arguments, AndroidX & optimization flags
+├── gradlew / gradlew.bat                # Cross-platform Gradle wrapper execution scripts
 ├── LICENSE                              # MIT License
 ├── metadata.json                        # Project description and capability metadata
-└── README.md                            # Comprehensive project documentation
+├── README.md                            # Comprehensive project documentation
+└── settings.gradle.kts                  # Gradle project structure & plugin repositories
 ```
 
 ---
