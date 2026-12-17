@@ -1,13 +1,17 @@
-# Countdown App — Modern Jetpack Compose & Home Screen Widgets
+# Countdown App | Android event timers and widgets
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Android%2024%2B-green.svg)](https://developer.android.com)
-[![Kotlin](https://img.shields.io/badge/Language-Kotlin%202.0%2B-purple.svg)](https://kotlinlang.org)
-[![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose%20%2F%20Material%203-blueviolet.svg)](https://developer.android.com/jetpack/compose)
-[![Room Database](https://img.shields.io/badge/Database-Room%20(SQLite)-orange.svg)](https://developer.android.com/training/data-storage/room)
-[![Roborazzi Tests](https://img.shields.io/badge/Testing-Robolectric%20%2B%20Roborazzi-brightgreen.svg)](https://github.com/takahirom/roborazzi)
+An Android utility for managing upcoming events and displaying live countdowns through the application and configurable home-screen widgets.
 
-> **Countdown App** is a production-grade, aesthetic Android utility application built entirely with modern Jetpack Compose, Material 3, and Kotlin Coroutines/Flow. It enables users to effortlessly track upcoming life events, deadlines, celebrations, and milestones with real-time accuracy, personalized aesthetic backdrops, and fully interactive, multi-sized Android Home Screen Widgets.
+[Application module](app/) · [Build configuration](build.gradle.kts) · [License](LICENSE)
+
+## Project highlights
+
+- **Mobile UI:** Kotlin, Jetpack Compose and Material 3 with reactive time displays.
+- **Android integration:** Multiple widget sizes, configuration flows and event deep links.
+- **Persistence and architecture:** Room-backed local event management and Kotlin Coroutines/Flow.
+- **Verification:** Unit and Roborazzi screenshot test commands are documented below.
+
+> **Scope:** A mobile software project; test and compatibility claims should be validated on the target Android version, launcher and device.
 
 ---
 
